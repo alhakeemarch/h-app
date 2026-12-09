@@ -548,7 +548,7 @@ class ProjectController extends Controller
         // ----------------------------------------------------------------- 
         if (in_array($request->owner_type_id, [1, 2, 3])) {
             $request->validate([
-                'owner_national_id' => 'required|numeric|starts_with:1,2|digits:10',
+                'owner_national_id' => 'required|numeric|starts_with:1,2,7,4|digits:10',
                 'owner_type_id' => 'required',
             ]);
             $found_person = Person::where('national_id', $request->owner_national_id)->first();

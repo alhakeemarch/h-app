@@ -741,6 +741,8 @@ class FileAndFolderController extends Controller
             '1443' => '//100.0.0.5/f$/data-server/Zaied/مشاريع منتهية/1443',
             '1444' => '//100.0.0.5/f$/data-server/Zaied/مشاريع منتهية/1444',
             '1445' => '//100.0.0.5/f$/data-server/Zaied/مشاريع منتهية/1445',
+            '1446' => '//100.0.0.5/f$/data-server/Zaied/مشاريع منتهية/1446',
+            '1447' => '//100.0.0.5/f$/data-server/Zaied/مشاريع منتهية/1447',
         ];
 
         foreach ($directories as $directory_key => $directory) {

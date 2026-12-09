@@ -174,6 +174,8 @@ class EmployeeController extends PersonController
     // -----------------------------------------------------------------------------------------------------------------
     public function check(Request $request, Person $person)
     {
+        dd(1);
+        return $request;
         if ($request->method() === "GET") {
             return view('employee.check');
         }
@@ -181,6 +183,7 @@ class EmployeeController extends PersonController
             'national_id' => 'required|numeric|starts_with:1,2|digits:10',
         ]);
         $found_person = $person->isexist($request->national_id)->first();
+        return $found_person;
         if ($found_person) {
             return redirect()->action('EmployeeController@show',  $found_person->id);
         } else {
